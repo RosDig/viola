@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta name="keywords" content="sito di prova in html e css">
+    <meta name="description" content="sito di prova in html e css">
+    <meta name="author" content="RoDiDo">
+    <meta name="generator" content="Visual Studio Code">
+    <meta name="copyright" content="2026 RoDiDo">
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitoprova4</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="/src/css/stile.css">
+</head>
+<body>
+
+<header>
+    <div class="nav-container">
+        <img class="logo" src="/assets/img/logo.png">
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#chi-siamo">Chi Siamo</a></li>
+                <li><a href="#servizi">Servizi</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+            </ul>
+        </nav>
+        <div class="social">
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+    <div class="hero-inner">
+        <p>Studio Creativo - dal 2020</p>
+        <h1>Costruiamo la tua <em>presenza digitale</em></h1>
+        <p>Soluzioni moderne, creative e su misura per far crescere il tuo brand online.</p>
+        <a href="#contatti" class="btn">Contatti</a>
+    </div>
+</section>
+
+<!-- CHI SIAMO -->
+<section id="chi-siamo">
+    <div class="chi-grid">
+        <div class="chi-img">
+            <img src="/assets/img/chi-siamo.webp">
+        </div>
+        <div class="chi-text">
+            <p>Chi siamo</p>
+            <h2>Creatività al servizio del tuo brand</h2>
+            <p>Siamo uno studio creativo specializzato in sviluppo web, branding e comunicazione digitale.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVIZI -->
+<section id="servizi">
+    <div class="section-header">
+        <h2>I nostri servizi</h2>
+        <p>Ogni progetto è costruito su misura per rispondere agli obiettivi del cliente.</p>
+    </div>
+    <div class="servizi-grid">
+        <div class="card">
+            <div class="card-num">01</div>
+            <div class="card-icon">🌍</div>
+            <h3>Sviluppo Siti Web</h3>
+            <p>Siti performanti, responsive e ottimizzati per i motori di ricerca.</p>
+        </div>
+        <div class="card">
+            <div class="card-num">02</div>
+            <div class="card-icon">🛒</div>
+            <h3>E-commerce</h3>
+            <p>Negozi online con UX curata, sicuri e pronti a convertire.</p>
+        </div>
+        <div class="card">
+            <div class="card-num">03</div>
+            <div class="card-icon">📈</div>
+            <h3>SEO & Marketing</h3>
+            <p>Strategie digitali per aumentare visibilità e traffico qualificato.</p>
+        </div>
+        <div class="card">
+            <div class="card-num">04</div>
+            <div class="card-icon">✨</div>
+            <h3>Brand Identity</h3>
+            <p>Logo, palette e visual identity coerente su tutti i canali.</p>
+        </div>
+    </div>  <!-- chiude servizi-grid -->
+</section>
+
+<!-- CONTATTI -->
+<section id="contatti">  <!-- id, non class! -->
+    <div class="contatti-inner">
+
+        <!-- Colonna sinistra: info -->
+        <div class="contatti-info">
+            <p>Contattaci</p>
+            <h2>Parliamo del tuo progetto</h2>
+            <div class="contact-detail">
+                <span>Email</span>
+                <a href="mailto:info@studio.it">info@studio.it</a>
+            </div>
+            <div class="contact-detail">
+                <span>Telefono</span>
+                <a href="tel:+390000000000">+39 000 000 0000</a>
+            </div>
+        </div>
+
+        <!-- Colonna destra: form -->
+        <form>
+            <input type="text"   placeholder="Nome">
+            <input type="email"  placeholder="Email">
+            <input type="text"   placeholder="Oggetto">
+            <textarea rows="4"   placeholder="Messaggio..."></textarea>
+            <button type="submit">Invia</button>
+        </form>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Tutti i diritti sono riservati</p>
+</footer>
+
+</body>
+</html>
